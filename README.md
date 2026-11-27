@@ -24,7 +24,7 @@ A production-oriented runtime privacy compliance auditing platform for websites.
 
 ```bash
 # 1. Clone and enter the repo
-git clone <repo-url> pra && cd pra
+git clone https://github.com/FadiSheh/privacy-runtime-auditor.git pra && cd pra
 
 # 2. Start all services — migrations and seed data run automatically
 docker compose up -d
